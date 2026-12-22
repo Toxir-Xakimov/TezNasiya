@@ -1,0 +1,43 @@
+### Maven / Build Output ###
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+### VS Code (just in case) ###
+.vscode/
+
+### Secrets & Local Config ###
+.env
+.env.*
+!.env.example
+src/main/resources/application-local.yml
+src/main/resources/application-local.yaml
+*.pem
+*.key
+
+### Logs & Crash / Test Dumps ###
+*.log
+*.dump
+*.dumpstream
+hs_err_pid*.log
+replay_pid*.log
+
+### Local Docker / Database Exports ###
+pgdata/
+*.sql.bak
+
+### OS Junk (Windows / macOS) ###
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+### Spring Initializr Help File ###
+HELP.md
